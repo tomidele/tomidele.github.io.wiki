@@ -7,10 +7,10 @@ N/A
 ### Usage
 Just enjoy!
 ### Contributing
-Hamlet
-Twelfth Night
-A Midsummer Night's Dream
-Richard III
+Hamlet<br>
+Twelfth Night<br>
+A Midsummer Night's Dream<br>
+Richard III<br>
 The Merchant of Venice
 ### Credits
 Willian Shakespeare
