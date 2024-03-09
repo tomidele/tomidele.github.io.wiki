@@ -1,1 +1,0 @@
-My Favourite Quotes from Shakespeare's Plays
